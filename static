@@ -1,0 +1,113 @@
+:root{--bg:#080d19;--panel:#111a2b;--panel2:#0d1627;--line:rgba(151,177,220,.13);--muted:#8190aa;--text:#eef4ff;--blue:#5b9dff;--cyan:#56d9e8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#172a4b 0%,var(--bg) 55%);color:var(--text);font-family:Inter,"Noto Sans TC",sans-serif;overflow-x:hidden}.ambient{position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(120px);opacity:.12;pointer-events:none}.ambient-one{background:#247cff;top:15%;left:-220px}.ambient-two{background:#00d6d6;right:-230px;top:55%}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);position:relative;z-index:1;background:rgba(8,13,25,.65);backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:11px;color:#edf4ff;text-decoration:none;font-weight:800;letter-spacing:2px;font-size:15px}.brand-icon{font-size:27px;color:var(--cyan)}.brand-muted{color:#6f819e}.top-status{font-size:10px;letter-spacing:1.5px;color:#9eacc4;display:flex;align-items:center;gap:9px}.status-dot,.live-pill i{width:7px;height:7px;background:#43dfaa;border-radius:50%;box-shadow:0 0 12px #43dfaa}.shell{width:min(1240px,90%);margin:0 auto;position:relative;z-index:1}.hero{text-align:center;padding:55px 0 35px}.eyebrow{font-size:10px;letter-spacing:2.5px;color:#91a4c2;display:flex;align-items:center;justify-content:center;gap:10px}.eyebrow span{height:1px;width:22px;background:var(--cyan)}h1{font-size:clamp(30px,5vw,46px);margin:16px 0 9px;font-weight:900;letter-spacing:2px}h1 span{color:#66a9ff}.subtitle{color:#8e9db6;font-size:14px;margin:0}.dashboard{display:grid;grid-template-columns:1.08fr .92fr;gap:20px;align-items:start}.panel{background:linear-gradient(145deg,rgba(19,30,49,.96),rgba(13,22,38,.96));border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 18px 55px rgba(0,0,0,.18)}.panel-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.panel-kicker{font-size:9px;letter-spacing:2px;color:#7186a8;font-weight:700}.panel h2{font-size:17px;margin:5px 0 0;letter-spacing:.5px}.live-pill{font-size:9px;letter-spacing:1.3px;color:#70e6b8;background:rgba(67,223,170,.09);border:1px solid rgba(67,223,170,.2);padding:6px 9px;border-radius:20px;display:flex;align-items:center;gap:7px}.live-pill i{width:6px;height:6px}.video-wrap{aspect-ratio:4/3;background:#050a13;border:1px solid rgba(105,158,235,.2);border-radius:12px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}video,canvas{position:absolute;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}canvas{pointer-events:none}.camera-placeholder{display:flex;flex-direction:column;align-items:center;gap:9px;color:#71829e;z-index:1;text-align:center;padding:20px}.camera-placeholder strong{font-size:14px;color:#c6d4e9}.camera-placeholder span{font-size:11px}.camera-symbol{font-size:42px;color:#4c9aff}.video-corner{position:absolute;width:18px;height:18px;border-color:#62baff;border-style:solid;z-index:2;opacity:.8}.top-left{top:10px;left:10px;border-width:2px 0 0 2px}.top-right{top:10px;right:10px;border-width:2px 2px 0 0}.bottom-left{bottom:10px;left:10px;border-width:0 0 2px 2px}.bottom-right{bottom:10px;right:10px;border-width:0 2px 2px 0}.scan-line{display:none;position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#49d9ff,transparent);box-shadow:0 0 12px #49d9ff;animation:scan 3s linear infinite;z-index:2}.running .scan-line{display:block}@keyframes scan{from{top:5%}to{top:95%}}.camera-actions{display:flex;gap:10px;margin-top:16px}.btn{border:0;border-radius:8px;padding:12px 17px;font:600 12px Inter,"Noto Sans TC";cursor:pointer;transition:.2s}.btn:disabled{opacity:.35;cursor:not-allowed}.btn-primary{background:linear-gradient(110deg,#3989fa,#4cafff);color:white;box-shadow:0 6px 20px rgba(57,137,250,.2);flex:1}.btn-primary:hover:not(:disabled){filter:brightness(1.12);transform:translateY(-1px)}.btn-secondary{background:#202c41;color:#b9c7dc;padding-inline:22px}.privacy-note{font-size:10px;color:#71819a;margin:12px 0 18px}.current-result{border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;align-items:center}.current-label{font-size:23px;font-weight:800;margin-top:5px;color:#eaf3ff}.confidence{text-align:right}.confidence strong{display:block;font-size:22px;color:var(--cyan)}.confidence span{font-size:10px;color:#8292ac}.right-column{display:flex;flex-direction:column;gap:20px}.mini-icon{color:#65b6ff;font-size:22px}.emotion-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.emotion-card{border:1px solid var(--line);background:rgba(7,14,27,.42);border-radius:11px;padding:14px}.emotion-top{display:flex;align-items:center;justify-content:space-between}.emoji{font-size:23px}.emotion-tag{font-size:8px;letter-spacing:1.4px;color:#8292ac}.emotion-card h3{font-size:13px;margin:9px 0 2px}.score strong{font-size:20px}.happy .score strong{color:#ffd36b}.sad .score strong{color:#75b8ff}.angry .score strong{color:#ff7c83}.tired .score strong{color:#c39aff}.bar{height:4px;background:#253149;border-radius:5px;margin-top:9px;overflow:hidden}.bar i{display:block;height:100%;width:0%;border-radius:5px;transition:width .3s}.happy .bar i{background:#ffd36b}.sad .bar i{background:#75b8ff}.angry .bar i{background:#ff7c83}.tired .bar i{background:#c39aff}.chart-caption{font-size:10px;color:#8292ac}.chart-wrap{height:175px;position:relative}.stats-row{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:12px;padding-top:14px}.stats-row div{display:flex;flex-direction:column;gap:4px}.stats-row strong{font-size:18px}.stats-row span{font-size:9px;color:#8292ac}.reset-btn{border:0;background:none;color:#8fa5c4;font:11px Inter,"Noto Sans TC";padding:12px 0 0;cursor:pointer}.reset-btn:hover{color:#fff}footer{display:flex;justify-content:space-between;color:#61728e;font-size:9px;letter-spacing:1px;padding:25px 2px 35px}footer span:first-child{color:#8da4c5;font-weight:800}@media(max-width:850px){.dashboard{grid-template-columns:1fr}.hero{padding-top:40px}.right-column{display:grid;grid-template-columns:1fr 1fr}}@media(max-width:620px){.shell{width:92%}.panel{padding:16px}.right-column{display:flex}.hero{padding:34px 0 26px}.eyebrow{font-size:8px;letter-spacing:1.5px}.subtitle{font-size:12px}.topbar{height:64px;padding:0 4%}footer{font-size:8px;gap:12px}.camera-actions .btn{padding:12px 8px}}
+const video = document.getElementById("video");
+const canvas = document.getElementById("overlay");
+const ctx = canvas.getContext("2d");
+const startBtn = document.getElementById("startBtn");
+const stopBtn = document.getElementById("stopBtn");
+const placeholder = document.getElementById("placeholder");
+const videoWrap = document.getElementById("videoWrap");
+const statusEl = document.getElementById("systemStatus");
+
+const names = {happy:"開心", sad:"難過", angry:"生氣", tired:"疲憊"};
+const keys = ["happy","sad","angry","tired"];
+let stream = null, running = false, timer = null, startedAt = 0, elapsedTimer = null;
+let counts = {happy:0,sad:0,angry:0,tired:0}, samples = 0;
+let sessionId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
+let chart;
+
+const chartCtx = document.getElementById("emotionChart").getContext("2d");
+chart = new Chart(chartCtx, {
+  type:"doughnut",
+  data:{labels:["開心","難過","生氣","疲憊"],datasets:[{data:[1,0,0,0],backgroundColor:["#ffd36b","#75b8ff","#ff7c83","#c39aff"],borderColor:"#111a2b",borderWidth:4,hoverOffset:5}]},
+  options:{responsive:true,maintainAspectRatio:false,cutout:"70%",plugins:{legend:{position:"right",labels:{color:"#9eacc4",usePointStyle:true,pointStyle:"circle",padding:15,font:{family:"Inter",size:10}}},tooltip:{enabled:true}}}
+});
+
+function resizeCanvas(){
+  const rect = video.getBoundingClientRect();
+  canvas.width = Math.max(1, Math.round(rect.width * devicePixelRatio));
+  canvas.height = Math.max(1, Math.round(rect.height * devicePixelRatio));
+}
+window.addEventListener("resize", resizeCanvas);
+
+function setStatus(text){statusEl.textContent=text;}
+function updateElapsed(){
+  const seconds = Math.floor((Date.now()-startedAt)/1000);
+  document.getElementById("elapsed").textContent =
+    `${String(Math.floor(seconds/60)).padStart(2,"0")}:${String(seconds%60).padStart(2,"0")}`;
+}
+function drawOverlay(data){
+  resizeCanvas();
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  if(!data.face_detected) return;
+  // A subtle centered targeting frame; exact face coordinates are not returned by server.
+  const w=canvas.width*.48,h=canvas.height*.62,x=(canvas.width-w)/2,y=(canvas.height-h)/2;
+  ctx.strokeStyle="#55d9ff";ctx.lineWidth=2*devicePixelRatio;
+  ctx.shadowColor="#55d9ff";ctx.shadowBlur=12*devicePixelRatio;
+  ctx.strokeRect(x,y,w,h);ctx.shadowBlur=0;
+}
+function updateUI(data){
+  document.getElementById("currentEmotion").textContent = data.face_detected ? data.label : "未偵測到人臉";
+  document.getElementById("confidence").textContent = data.face_detected ? `${data.confidence}%` : "—";
+  keys.forEach(k=>{
+    const value = data.scores[k] ?? 0;
+    document.getElementById(k+"Score").textContent = `${value.toFixed(1)}%`;
+    document.getElementById(k+"Bar").style.width = `${Math.min(100,Math.max(0,value))}%`;
+  });
+  if(data.face_detected){
+    counts[data.emotion]++; samples++;
+    document.getElementById("totalSamples").textContent=samples;
+    const dominant=keys.reduce((a,b)=>counts[a]>=counts[b]?a:b);
+    document.getElementById("dominantEmotion").textContent=names[dominant];
+    chart.data.datasets[0].data=keys.map(k=>counts[k]);
+    chart.update();
+  }
+  drawOverlay(data);
+}
+async function analyzeFrame(){
+  if(!running || video.readyState < 2) return;
+  const temp=document.createElement("canvas");
+  const scale=Math.min(1,640/video.videoWidth);
+  temp.width=Math.round(video.videoWidth*scale);temp.height=Math.round(video.videoHeight*scale);
+  temp.getContext("2d").drawImage(video,0,0,temp.width,temp.height);
+  try{
+    const response=await fetch("/api/analyze",{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({session_id:sessionId,image:temp.toDataURL("image/jpeg",.78)})
+    });
+    const data=await response.json();
+    if(!response.ok || !data.ok) throw new Error(data.error || "分析失敗");
+    updateUI(data);
+  }catch(err){setStatus("ANALYSIS ERROR");console.error(err);}
+}
+async function start(){
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"user",width:{ideal:640},height:{ideal:480}},audio:false});
+    video.srcObject=stream;await video.play();
+    running=true;placeholder.style.display="none";videoWrap.classList.add("running");
+    startBtn.disabled=true;stopBtn.disabled=false;setStatus("AI ANALYSIS RUNNING");
+    startedAt=Date.now();elapsedTimer=setInterval(updateElapsed,1000);
+    await analyzeFrame();timer=setInterval(analyzeFrame,1800);
+  }catch(err){
+    alert("無法啟動攝影機。請確認已允許瀏覽器使用攝影機，且網站使用 HTTPS 或 localhost。");
+    setStatus("CAMERA ACCESS DENIED");console.error(err);
+  }
+}
+function stop(){
+  running=false;clearInterval(timer);clearInterval(elapsedTimer);
+  if(stream) stream.getTracks().forEach(track=>track.stop());
+  stream=null;video.srcObject=null;ctx.clearRect(0,0,canvas.width,canvas.height);
+  placeholder.style.display="flex";videoWrap.classList.remove("running");
+  startBtn.disabled=false;stopBtn.disabled=true;setStatus("SYSTEM READY");
+}
+function reset(){
+  counts={happy:0,sad:0,angry:0,tired:0};samples=0;
+  document.getElementById("totalSamples").textContent="0";
+  document.getElementById("dominantEmotion").textContent="—";
+  keys.forEach(k=>{document.getElementById(k+"Score").textContent="0%";document.getElementById(k+"Bar").style.width="0%";});
+  chart.data.datasets[0].data=[1,0,0,0];chart.update();
+}
+startBtn.addEventListener("click",start);
+stopBtn.addEventListener("click",stop);
+document.getElementById("resetBtn").addEventListener("click",reset);
+window.addEventListener("beforeunload",stop);
